@@ -25686,6 +25686,7 @@
       "type": "Feature",
       "id": "way/72439895",
       "properties": {
+        "cycleway:both": "no",
         "highway": "unclassified",
         "name": "Westernieuwweg",
         "surface": "asphalt",
@@ -97660,7 +97661,7 @@
         "highway": "living_street",
         "horse": "no",
         "lit": "yes",
-        "maxspeed": "30",
+        "maxspeed": "20",
         "motor_vehicle": "yes",
         "name": "Pontstraat",
         "smoothness": "excellent",
@@ -108310,106 +108311,16 @@
       "type": "Feature",
       "id": "way/61374844",
       "properties": {
-        "abandoned:railway": "rail",
         "bicycle": "no",
         "dog": "leashed",
         "foot": "yes",
         "highway": "path",
-        "railway": "abandoned",
         "surface": "ground",
         "id": "way/61374844"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [
-            3.382952,
-            50.7819144
-          ],
-          [
-            3.3832722,
-            50.7818624
-          ],
-          [
-            3.3833901,
-            50.7818286
-          ],
-          [
-            3.3835766,
-            50.7817943
-          ],
-          [
-            3.3836713,
-            50.7818179
-          ],
-          [
-            3.383748,
-            50.7818476
-          ],
-          [
-            3.3838425,
-            50.7818583
-          ],
-          [
-            3.3839156,
-            50.7818437
-          ],
-          [
-            3.3839953,
-            50.7818198
-          ],
-          [
-            3.3841373,
-            50.7817811
-          ],
-          [
-            3.3842958,
-            50.7817468
-          ],
-          [
-            3.3844728,
-            50.7817124
-          ],
-          [
-            3.3846066,
-            50.781683
-          ],
-          [
-            3.3847612,
-            50.7816567
-          ],
-          [
-            3.3848804,
-            50.7816319
-          ],
-          [
-            3.3850869,
-            50.7815893
-          ],
-          [
-            3.3851366,
-            50.78153
-          ],
-          [
-            3.3851803,
-            50.781489
-          ],
-          [
-            3.3854133,
-            50.7814292
-          ],
-          [
-            3.3856773,
-            50.7813642
-          ],
-          [
-            3.3859271,
-            50.7813211
-          ],
-          [
-            3.3860772,
-            50.781286
-          ],
           [
             3.3861819,
             50.7812573
@@ -124175,15 +124086,12 @@
       "type": "Feature",
       "id": "way/116867727",
       "properties": {
-        "abandoned:railway": "rail",
         "bicycle": "designated",
         "foot": "designated",
         "highway": "path",
         "horse": "yes",
         "lit": "yes",
         "name": "Guldenspoorpad",
-        "railway": "abandoned",
-        "ref": "L83;L85",
         "segregated": "no",
         "smoothness": "excellent",
         "speed_pedelec": "designated",
@@ -124274,14 +124182,6 @@
           [
             3.4357942,
             50.7727091
-          ],
-          [
-            3.4355841,
-            50.7727462
-          ],
-          [
-            3.4353702,
-            50.772785
           ]
         ]
       }
@@ -129947,20 +129847,8 @@
             50.7725128
           ],
           [
-            3.4371089,
-            50.772519
-          ],
-          [
-            3.4370296,
-            50.7725191
-          ],
-          [
-            3.4369883,
-            50.7725154
-          ],
-          [
-            3.4369445,
-            50.7725072
+            3.4371062,
+            50.7725204
           ]
         ]
       }
@@ -145434,7 +145322,7 @@
         "highway": "living_street",
         "horse": "no",
         "lit": "yes",
-        "maxspeed": "30",
+        "maxspeed": "20",
         "motor_vehicle": "yes",
         "name": "Pontstraat",
         "oneway": "no",
@@ -145462,20 +145350,8 @@
             50.9366636
           ],
           [
-            4.041675,
-            50.9370029
-          ],
-          [
-            4.0414551,
-            50.9371696
-          ],
-          [
-            4.0413499,
-            50.9372232
-          ],
-          [
-            4.041086,
-            50.9374498
+            4.0417573,
+            50.9369413
           ]
         ]
       }
@@ -150904,8 +150780,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            3.3779309,
-            50.7844315
+            3.3779381,
+            50.7844467
           ],
           [
             3.3779304,
@@ -156594,12 +156470,16 @@
             50.7634543
           ],
           [
-            3.6388205,
-            50.7637877
+            3.6386006,
+            50.7636842
           ],
           [
-            3.6398396,
-            50.7644626
+            3.6390431,
+            50.7639012
+          ],
+          [
+            3.6394292,
+            50.7641962
           ],
           [
             3.6399894,
@@ -182807,11 +182687,9 @@
       "type": "Feature",
       "id": "way/1175186833",
       "properties": {
-        "abandoned:railway": "rail",
         "bicycle": "no",
         "foot": "yes",
         "highway": "path",
-        "railway": "abandoned",
         "surface": "sett",
         "id": "way/1175186833"
       },
@@ -188410,6 +188288,7 @@
         "lit": "no",
         "name": "Guldenspoorpad",
         "railway": "abandoned",
+        "ref": "L83",
         "segregated": "no",
         "smoothness": "excellent",
         "speed_pedelec": "designated",
@@ -188447,6 +188326,7 @@
         "lit": "no",
         "name": "Guldenspoorpad",
         "railway": "abandoned",
+        "ref": "L83",
         "segregated": "no",
         "smoothness": "excellent",
         "speed_pedelec": "designated",
@@ -189597,6 +189477,7 @@
         "foot": "yes",
         "highway": "path",
         "railway": "abandoned",
+        "ref": "L83",
         "surface": "ground",
         "id": "way/1583621906"
       },
@@ -189604,8 +189485,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            3.3779309,
-            50.7844315
+            3.3779381,
+            50.7844467
           ],
           [
             3.3780065,
@@ -189724,20 +189605,20 @@
             50.7821811
           ],
           [
-            3.3822049,
-            50.7821365
+            3.3821977,
+            50.7821312
           ],
           [
             3.3824756,
             50.7820481
           ],
           [
-            3.3827258,
-            50.7819711
+            3.382673,
+            50.7819931
           ],
           [
-            3.3828546,
-            50.7819336
+            3.3828234,
+            50.7819488
           ],
           [
             3.382952,
@@ -189792,6 +189673,309 @@
           [
             2.7582798,
             50.8922795
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1585922137",
+      "properties": {
+        "bicycle": "yes",
+        "highway": "living_street",
+        "horse": "no",
+        "lit": "yes",
+        "maxspeed": "20",
+        "motor_vehicle": "yes",
+        "name": "Pontstraat",
+        "oneway": "no",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "id": "way/1585922137"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.0416117,
+            50.9370509
+          ],
+          [
+            4.0414551,
+            50.9371696
+          ],
+          [
+            4.0413499,
+            50.9372232
+          ],
+          [
+            4.041086,
+            50.9374498
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1585922138",
+      "properties": {
+        "bicycle": "yes",
+        "hazard": "school_zone",
+        "highway": "living_street",
+        "horse": "no",
+        "lit": "yes",
+        "maxspeed": "20",
+        "motor_vehicle": "yes",
+        "name": "Pontstraat",
+        "oneway": "no",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "id": "way/1585922138"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.0417573,
+            50.9369413
+          ],
+          [
+            4.041675,
+            50.9370029
+          ],
+          [
+            4.0416117,
+            50.9370509
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1585992524",
+      "properties": {
+        "abandoned:railway": "rail",
+        "bicycle": "no",
+        "dog": "leashed",
+        "foot": "yes",
+        "highway": "path",
+        "railway": "abandoned",
+        "ref": "L83",
+        "surface": "ground",
+        "id": "way/1585992524"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.382952,
+            50.7819144
+          ],
+          [
+            3.3832173,
+            50.7818544
+          ],
+          [
+            3.3835586,
+            50.7817844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1585992525",
+      "properties": {
+        "bicycle": "no",
+        "dog": "leashed",
+        "foot": "yes",
+        "highway": "path",
+        "surface": "ground",
+        "id": "way/1585992525"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.3835586,
+            50.7817844
+          ],
+          [
+            3.3836713,
+            50.7818179
+          ],
+          [
+            3.383748,
+            50.7818476
+          ],
+          [
+            3.3838425,
+            50.7818583
+          ],
+          [
+            3.3839156,
+            50.7818437
+          ],
+          [
+            3.3839953,
+            50.7818198
+          ],
+          [
+            3.3841373,
+            50.7817811
+          ],
+          [
+            3.3842958,
+            50.7817468
+          ],
+          [
+            3.3844728,
+            50.7817124
+          ],
+          [
+            3.3846066,
+            50.781683
+          ],
+          [
+            3.3847612,
+            50.7816567
+          ],
+          [
+            3.3848804,
+            50.7816319
+          ],
+          [
+            3.3850869,
+            50.7815893
+          ],
+          [
+            3.3851366,
+            50.78153
+          ],
+          [
+            3.3851767,
+            50.7814708
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1585992526",
+      "properties": {
+        "abandoned:railway": "rail",
+        "bicycle": "no",
+        "dog": "leashed",
+        "foot": "yes",
+        "highway": "path",
+        "railway": "abandoned",
+        "ref": "L83",
+        "surface": "ground",
+        "id": "way/1585992526"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.3851767,
+            50.7814708
+          ],
+          [
+            3.3854133,
+            50.7814292
+          ],
+          [
+            3.3856845,
+            50.781371
+          ],
+          [
+            3.3859271,
+            50.7813211
+          ],
+          [
+            3.3860772,
+            50.781286
+          ],
+          [
+            3.3861819,
+            50.7812573
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1586325897",
+      "properties": {
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "horse": "yes",
+        "lit": "yes",
+        "name": "Guldenspoorpad",
+        "railway": "abandoned",
+        "ref": "L83",
+        "segregated": "no",
+        "smoothness": "excellent",
+        "speed_pedelec": "designated",
+        "surface": "asphalt",
+        "traffic_sign": "BE:C3,BE:M11",
+        "vehicle": "no",
+        "id": "way/1586325897"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.4357942,
+            50.7727091
+          ],
+          [
+            3.4355841,
+            50.7727462
+          ],
+          [
+            3.4353702,
+            50.772785
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1586325898",
+      "properties": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "lit": "yes",
+        "name": "Guldenspoorpad",
+        "segregated": "no",
+        "smoothness": "excellent",
+        "speed_pedelec": "yes",
+        "surface": "asphalt",
+        "traffic_sign": "BE:C3,BE:M11",
+        "id": "way/1586325898"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.4371062,
+            50.7725204
+          ],
+          [
+            3.4370296,
+            50.7725191
+          ],
+          [
+            3.4369883,
+            50.7725154
+          ],
+          [
+            3.4369445,
+            50.7725072
           ]
         ]
       }
