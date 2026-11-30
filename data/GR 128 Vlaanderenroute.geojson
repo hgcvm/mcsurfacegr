@@ -176238,6 +176238,7 @@
       "type": "Feature",
       "id": "way/38750747",
       "properties": {
+        "designation": "communal_road",
         "highway": "unclassified",
         "lane_markings": "no",
         "name": "Volmolenweg",
@@ -176245,6 +176246,8 @@
         "sidewalk": "no",
         "smoothness": "excellent",
         "surface": "asphalt",
+        "vicinal_ref": "Buurtweg nr. 41",
+        "vicinal_type": "road",
         "width": "2.5",
         "id": "way/38750747"
       },
@@ -176262,37 +176265,6 @@
           [
             5.1701985,
             50.8179516
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/38785269",
-      "properties": {
-        "highway": "residential",
-        "lit": "yes",
-        "maxspeed": "30",
-        "name": "Fabriekstraat",
-        "sidewalk": "no",
-        "smoothness": "intermediate",
-        "surface": "asphalt",
-        "id": "way/38785269"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            5.1729895,
-            50.8180276
-          ],
-          [
-            5.172972,
-            50.8180037
-          ],
-          [
-            5.1725447,
-            50.8174212
           ]
         ]
       }
@@ -178069,10 +178041,13 @@
       "type": "Feature",
       "id": "way/288985953",
       "properties": {
+        "designation": "communal_road",
         "highway": "unclassified",
         "lane_markings": "no",
         "name": "Volmolenweg",
         "surface": "asphalt",
+        "vicinal_ref": "Buurtweg nr. 41",
+        "vicinal_type": "road",
         "id": "way/288985953"
       },
       "geometry": {
@@ -178097,11 +178072,14 @@
       "type": "Feature",
       "id": "way/288985956",
       "properties": {
+        "designation": "communal_road",
         "highway": "unclassified",
         "lane_markings": "no",
         "name": "Volmolenweg",
         "smoothness": "excellent",
         "surface": "asphalt",
+        "vicinal_ref": "Buurtweg nr. 45",
+        "vicinal_type": "road",
         "width": "2",
         "id": "way/288985956"
       },
@@ -180112,6 +180090,74 @@
     },
     {
       "type": "Feature",
+      "id": "way/1330604606",
+      "properties": {
+        "foot": "yes",
+        "highway": "cycleway",
+        "oneway": "no",
+        "surface": "asphalt",
+        "id": "way/1330604606"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.1725447,
+            50.8174212
+          ],
+          [
+            5.1725774,
+            50.8174134
+          ],
+          [
+            5.1725909,
+            50.8174083
+          ],
+          [
+            5.1726046,
+            50.8174047
+          ],
+          [
+            5.1726184,
+            50.8174039
+          ],
+          [
+            5.1726245,
+            50.8174126
+          ],
+          [
+            5.172626,
+            50.8174202
+          ],
+          [
+            5.1726294,
+            50.8174276
+          ],
+          [
+            5.1726417,
+            50.8174445
+          ],
+          [
+            5.1729554,
+            50.8178851
+          ],
+          [
+            5.1729872,
+            50.8179142
+          ],
+          [
+            5.1730256,
+            50.8179412
+          ],
+          [
+            5.1730691,
+            50.8179943
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "way/1347158869",
       "properties": {
         "bicycle": "yes",
@@ -180158,9 +180204,11 @@
       "type": "Feature",
       "id": "way/1349770930",
       "properties": {
+        "foot": "yes",
         "highway": "cycleway",
         "lit": "yes",
         "name": "Boomgaardenstraat",
+        "segregated": "yes",
         "surface": "concrete",
         "id": "way/1349770930"
       },
@@ -180180,12 +180228,8 @@
             50.8176135
           ],
           [
-            5.1730708,
-            50.8179921
-          ],
-          [
-            5.1729895,
-            50.8180276
+            5.1730691,
+            50.8179943
           ]
         ]
       }
