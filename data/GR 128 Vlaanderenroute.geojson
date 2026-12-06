@@ -44508,6 +44508,7 @@
         "name": "Eerste Bochtweg",
         "oneway": "yes",
         "oneway:bicycle": "no",
+        "oneway:mofa": "no",
         "surface": "concrete",
         "id": "way/41600880"
       },
@@ -70315,6 +70316,10 @@
             50.9828409
           ],
           [
+            4.061081,
+            50.9829054
+          ],
+          [
             4.0606109,
             50.9830049
           ],
@@ -70323,8 +70328,8 @@
             50.9831017
           ],
           [
-            4.0595117,
-            50.9833929
+            4.0595127,
+            50.9833941
           ],
           [
             4.0588286,
@@ -93877,6 +93882,7 @@
       "properties": {
         "access": "delivery",
         "bicycle": "yes",
+        "foot": "yes",
         "highway": "service",
         "motor_vehicle": "no",
         "surface": "asphalt",
@@ -103260,18 +103266,6 @@
           [
             4.7308382,
             50.8607259
-          ],
-          [
-            4.7312979,
-            50.8604365
-          ],
-          [
-            4.7313322,
-            50.8604046
-          ],
-          [
-            4.731347,
-            50.8603685
           ]
         ]
       }
@@ -142075,6 +142069,78 @@
     },
     {
       "type": "Feature",
+      "id": "way/1590189846",
+      "properties": {
+        "cyclestreet": "yes",
+        "description": "the street has a lateral hump in the middle, cars are supposed to have their 2 left wheels on it",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "30",
+        "name": "Hoegaardsestraat",
+        "overtaking:motor_vehicle": "no",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
+        "id": "way/1590189846"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.7311748,
+            50.860514
+          ],
+          [
+            4.7312979,
+            50.8604365
+          ],
+          [
+            4.7313322,
+            50.8604046
+          ],
+          [
+            4.731347,
+            50.8603685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1590189847",
+      "properties": {
+        "covered": "yes",
+        "cyclestreet": "yes",
+        "description": "the street has a lateral hump in the middle, cars are supposed to have their 2 left wheels on it",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "30",
+        "name": "Hoegaardsestraat",
+        "oneway": "no",
+        "overtaking:motor_vehicle": "no",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
+        "id": "way/1590189847"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.7308382,
+            50.8607259
+          ],
+          [
+            4.7311748,
+            50.860514
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "way/31347411",
       "properties": {
         "bridge": "yes",
@@ -170172,8 +170238,8 @@
             50.8643968
           ],
           [
-            4.7112476,
-            50.8647096
+            4.711291,
+            50.8644974
           ]
         ]
       }
@@ -175786,6 +175852,76 @@
           [
             4.7155663,
             50.8846767
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1590190212",
+      "properties": {
+        "cycleway:both": "shared_lane",
+        "cycleway:both:lane": "advisory",
+        "highway": "tertiary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "default",
+        "maxspeed": "30",
+        "name": "Geldenaaksebaan",
+        "old_name": "Jodoigne",
+        "parking:both": "no",
+        "sidewalk": "both",
+        "surface": "asphalt",
+        "traffic_sign": "BE:F4a;BE:F1a",
+        "zone:traffic": "BE-VLG:urban",
+        "id": "way/1590190212"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.71127,
+            50.8645964
+          ],
+          [
+            4.7112476,
+            50.8647096
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1590190213",
+      "properties": {
+        "covered": "yes",
+        "cycleway:both": "shared_lane",
+        "cycleway:both:lane": "advisory",
+        "highway": "tertiary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "default",
+        "maxspeed": "30",
+        "name": "Geldenaaksebaan",
+        "old_name": "Jodoigne",
+        "oneway": "no",
+        "parking:both": "no",
+        "sidewalk": "both",
+        "surface": "asphalt",
+        "traffic_sign": "BE:F4a;BE:F1a",
+        "zone:traffic": "BE-VLG:urban",
+        "id": "way/1590190213"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.711291,
+            50.8644974
+          ],
+          [
+            4.71127,
+            50.8645964
           ]
         ]
       }
