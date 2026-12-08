@@ -453,8 +453,12 @@
       "properties": {
         "cycleway": "track",
         "highway": "residential",
+        "maxspeed": "50",
         "name": "Winkelstraat",
         "smoothness": "good",
+        "source:maxspeed": "BE-VLG:zone50",
+        "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/17952000"
       },
       "geometry": {
@@ -13216,9 +13220,14 @@
       "id": "way/194938581",
       "properties": {
         "highway": "unclassified",
+        "maxspeed": "50",
+        "maxweight": "3.5",
+        "maxweight:conditional": "none @ delivery",
         "name": "Herbroekstraat",
         "smoothness": "intermediate",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "concrete",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/194938581"
       },
       "geometry": {
@@ -13245,8 +13254,8 @@
             50.873889
           ],
           [
-            5.3767809,
-            50.8733207
+            5.3765828,
+            50.8734182
           ]
         ]
       }
@@ -36375,9 +36384,12 @@
         "cycleway": "track",
         "highway": "residential",
         "lane_markings": "no",
+        "maxspeed": "50",
         "name": "Winkelstraat",
         "smoothness": "good",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/722981686"
       },
       "geometry": {
@@ -44417,6 +44429,33 @@
           [
             5.2634763,
             50.7736516
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1590814191",
+      "properties": {
+        "highway": "unclassified",
+        "maxspeed": "50",
+        "name": "Herbroekstraat",
+        "smoothness": "intermediate",
+        "source:maxspeed": "BE-VLG:zone50",
+        "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
+        "id": "way/1590814191"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.3765828,
+            50.8734182
+          ],
+          [
+            5.3767809,
+            50.8733207
           ]
         ]
       }

@@ -36442,9 +36442,12 @@
       "properties": {
         "highway": "tertiary",
         "lane_markings": "no",
+        "maxspeed": "30",
         "name": "Brandstraat",
+        "source:maxspeed": "BE-VLG:zone30",
         "surface": "asphalt",
         "width": "5",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/337081195"
       },
       "geometry": {
@@ -36496,13 +36499,13 @@
         "highway": "residential",
         "lane_markings": "no",
         "lit": "yes",
-        "maxspeed": "50",
+        "maxspeed": "30",
         "name": "Bredeweg",
         "sidewalk": "no",
-        "source:maxspeed": "BE:zone50",
+        "source:maxspeed": "BE-VLG:zone30",
         "surface": "concrete",
         "width": "5",
-        "zone:traffic": "BE-VLG:rural",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/337081196"
       },
       "geometry": {
@@ -36794,9 +36797,10 @@
         "highway": "residential",
         "lane_markings": "no",
         "lit": "yes",
-        "maxspeed": "50",
+        "maxspeed": "30",
         "name": "Bredeweg",
         "sidewalk": "both",
+        "source:maxspeed": "BE-VLG:zone30",
         "surface": "concrete",
         "width": "5",
         "zone:traffic": "BE-VLG:urban",
