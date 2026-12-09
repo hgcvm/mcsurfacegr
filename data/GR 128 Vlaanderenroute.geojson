@@ -15572,6 +15572,7 @@
         "highway": "tertiary",
         "maxspeed": "50",
         "name": "Roelants du Vivierlaan",
+        "smoothness": "intermediate",
         "source:maxspeed": "sign",
         "surface": "asphalt",
         "zone:traffic": "BE-VLG:rural",
@@ -15601,6 +15602,7 @@
         "layer": "1",
         "maxspeed": "50",
         "name": "Roelants du Vivierlaan",
+        "smoothness": "intermediate",
         "source:maxspeed": "sign",
         "surface": "asphalt",
         "zone:traffic": "BE-VLG:rural",
@@ -25531,8 +25533,12 @@
       "type": "Feature",
       "id": "way/36250280",
       "properties": {
-        "access": "destination",
+        "access": "yes",
+        "bicycle": "yes",
+        "foot": "yes",
         "highway": "track",
+        "horse": "unknown",
+        "motor_vehicle": "no",
         "name": "Nekummerweg",
         "surface": "compacted",
         "tracktype": "grade2",
@@ -52234,6 +52240,7 @@
         "highway": "tertiary",
         "maxspeed": "50",
         "name": "Pasbrugstraat",
+        "smoothness": "intermediate",
         "source:maxspeed": "sign",
         "surface": "asphalt",
         "zone:traffic": "BE-VLG:rural",
@@ -53049,6 +53056,7 @@
       "id": "way/61765029",
       "properties": {
         "highway": "unclassified",
+        "maxspeed": "50",
         "name": "Bosselaar",
         "surface": "asphalt",
         "id": "way/61765029"
@@ -53071,10 +53079,6 @@
           [
             5.5292357,
             50.8404578
-          ],
-          [
-            5.5293084,
-            50.8405525
           ]
         ]
       }
@@ -94921,6 +94925,7 @@
       "properties": {
         "embankment": "yes",
         "highway": "cycleway",
+        "lit": "no",
         "name": "Scheldedijk (linkeroever)",
         "surface": "asphalt",
         "towpath": "yes",
@@ -132972,7 +132977,7 @@
       "type": "Feature",
       "id": "way/1290952259",
       "properties": {
-        "access": "destination",
+        "access": "yes",
         "highway": "unclassified",
         "name": "Nekummerweg",
         "surface": "asphalt",
@@ -142135,6 +142140,30 @@
           [
             4.7311748,
             50.860514
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1591938313",
+      "properties": {
+        "highway": "unclassified",
+        "maxspeed": "70",
+        "name": "Bosselaar",
+        "surface": "asphalt",
+        "id": "way/1591938313"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.5292357,
+            50.8404578
+          ],
+          [
+            5.5293084,
+            50.8405525
           ]
         ]
       }
@@ -178519,6 +178548,10 @@
           [
             5.1607943,
             50.815924
+          ],
+          [
+            5.1607735,
+            50.8159128
           ],
           [
             5.1603794,
