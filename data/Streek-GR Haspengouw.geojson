@@ -205,7 +205,10 @@
       "properties": {
         "cycleway:both": "no",
         "highway": "residential",
+        "maxspeed": "50",
         "name": "Meremweg",
+        "source:maxspeed": "BE-VLG:urban",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/23111251"
       },
       "geometry": {
@@ -824,7 +827,7 @@
       "id": "way/35325870",
       "properties": {
         "highway": "cycleway",
-        "sidewalk": "yes",
+        "sidewalk": "right",
         "smoothness": "intermediate",
         "surface": "paving_stones",
         "id": "way/35325870"
@@ -895,6 +898,10 @@
           [
             5.5086257,
             50.8671728
+          ],
+          [
+            5.5085558,
+            50.8671995
           ],
           [
             5.5084567,
@@ -1008,12 +1015,15 @@
         "cycleway:both": "no",
         "highway": "secondary",
         "lane_markings": "no",
+        "maxspeed": "50",
         "name": "Tongersestraat",
         "operator": "Stad Bilzen-Hoeselt",
         "ref": "N730",
         "sidewalk": "both",
+        "source:maxspeed": "BE-VLG:urban",
         "surface": "paving_stones",
         "traffic_calming": "table",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/46703475"
       },
       "geometry": {
@@ -1022,6 +1032,10 @@
           [
             5.5084567,
             50.8672373
+          ],
+          [
+            5.5084944,
+            50.8672733
           ],
           [
             5.5085412,
@@ -4293,11 +4307,14 @@
         "highway": "secondary",
         "lane_markings": "no",
         "lanes": "2",
+        "maxspeed": "50",
         "name": "Tongersestraat",
         "operator": "Stad Bilzen-Hoeselt",
         "ref": "N730",
         "sidewalk": "both",
+        "source:maxspeed": "BE-VLG:urban",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/1463170302"
       },
       "geometry": {
