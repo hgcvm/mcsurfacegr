@@ -2866,18 +2866,6 @@
           [
             3.7093498,
             51.0434718
-          ],
-          [
-            3.7092747,
-            51.0434998
-          ],
-          [
-            3.7092561,
-            51.0435209
-          ],
-          [
-            3.7092092,
-            51.0435738
           ]
         ]
       }
@@ -115994,6 +115982,7 @@
       "id": "way/781140956",
       "properties": {
         "bicycle": "designated",
+        "covered": "yes",
         "foot": "designated",
         "highway": "path",
         "layer": "-1",
@@ -116002,7 +115991,6 @@
         "segregated": "no",
         "surface": "concrete",
         "traffic_sign": "BE:C3,BE:M2_nl,GIV[uitgezonderd diensten]",
-        "tunnel": "yes",
         "wikidata": "Q115811223",
         "id": "way/781140956"
       },
@@ -118604,20 +118592,16 @@
             51.0434574
           ],
           [
+            3.7072989,
+            51.0434569
+          ],
+          [
             3.7081174,
             51.0434541
           ],
           [
             3.7089152,
             51.0434498
-          ],
-          [
-            3.7091251,
-            51.0435124
-          ],
-          [
-            3.7092092,
-            51.0435738
           ]
         ]
       }
@@ -118646,6 +118630,10 @@
           [
             3.7044734,
             51.0438951
+          ],
+          [
+            3.7047501,
+            51.0438248
           ],
           [
             3.7047741,
@@ -142177,6 +142165,53 @@
           [
             5.5293084,
             50.8405525
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1593835617",
+      "properties": {
+        "highway": "footway",
+        "id": "way/1593835617"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.7089152,
+            51.0434498
+          ],
+          [
+            3.7090823,
+            51.0434489
+          ],
+          [
+            3.7093191,
+            51.0434255
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1593835618",
+      "properties": {
+        "footway": "link",
+        "highway": "footway",
+        "id": "way/1593835618"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.7093191,
+            51.0434255
+          ],
+          [
+            3.7093498,
+            51.0434718
           ]
         ]
       }
@@ -170815,6 +170850,10 @@
         "oneway": "no",
         "parking:both": "no",
         "sidewalk:left": "no",
+        "smokefree": "yes",
+        "smoking": "no",
+        "smoking:cannabis": "no",
+        "smoking:outside": "no",
         "smoothness": "excellent",
         "surface": "asphalt",
         "width": "4",
