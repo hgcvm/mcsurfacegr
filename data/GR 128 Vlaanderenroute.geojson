@@ -18266,7 +18266,6 @@
         "highway": "residential",
         "maxspeed": "50",
         "name": "Barelweg",
-        "source:maxspeed": "BE:zone50",
         "id": "way/30152580"
       },
       "geometry": {
@@ -23950,24 +23949,44 @@
             50.9663688
           ],
           [
-            4.2804016,
+            4.2804295,
             50.9662738
           ],
           [
-            4.2803671,
-            50.9661062
+            4.28039,
+            50.9662196
           ],
           [
-            4.2804361,
-            50.9660163
+            4.2803677,
+            50.9661704
           ],
           [
-            4.2805563,
-            50.9659285
+            4.2803697,
+            50.9661394
           ],
           [
-            4.28057,
-            50.9658639
+            4.28038,
+            50.9661091
+          ],
+          [
+            4.2804439,
+            50.9660358
+          ],
+          [
+            4.2805109,
+            50.9659874
+          ],
+          [
+            4.2805703,
+            50.9659272
+          ],
+          [
+            4.2805834,
+            50.9658678
+          ],
+          [
+            4.2805685,
+            50.9658182
           ],
           [
             4.2805329,
@@ -74028,7 +74047,13 @@
       "type": "Feature",
       "id": "way/172524178",
       "properties": {
+        "handrail": "yes",
         "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "step_count": "38",
+        "surface": "concrete",
+        "tactile_paving": "no",
         "id": "way/172524178"
       },
       "geometry": {
@@ -75865,6 +75890,7 @@
       "id": "way/180139785",
       "properties": {
         "highway": "path",
+        "surface": "paving_stones",
         "id": "way/180139785"
       },
       "geometry": {
@@ -75898,6 +75924,7 @@
       "id": "way/180139786",
       "properties": {
         "highway": "path",
+        "surface": "concrete",
         "id": "way/180139786"
       },
       "geometry": {
@@ -75908,8 +75935,8 @@
             50.9854303
           ],
           [
-            3.5251527,
-            50.985748
+            3.5249398,
+            50.9856814
           ]
         ]
       }
@@ -76341,6 +76368,7 @@
       "properties": {
         "fixme": "ligt hier een weg?",
         "highway": "path",
+        "surface": "concrete",
         "id": "way/181330060"
       },
       "geometry": {
@@ -91217,14 +91245,15 @@
       "id": "way/330586069",
       "properties": {
         "highway": "path",
+        "surface": "paving_stones",
         "id": "way/330586069"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            3.5252888,
-            50.9858055
+            3.525286,
+            50.985805
           ],
           [
             3.525292,
@@ -91250,6 +91279,7 @@
       "id": "way/330586070",
       "properties": {
         "highway": "path",
+        "surface": "paving_stones",
         "tunnel": "building_passage",
         "id": "way/330586070"
       },
@@ -91257,12 +91287,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            3.5251527,
-            50.985748
+            3.5251088,
+            50.9857307
           ],
           [
-            3.5252888,
-            50.9858055
+            3.525286,
+            50.985805
           ]
         ]
       }
@@ -112487,6 +112517,7 @@
         "name": "Markt",
         "oneway": "no",
         "overtaking:motor_vehicle": "no",
+        "sidewalk:both": "separate",
         "surface": "concrete",
         "traffic_sign": "BE:ZONE;BE:F111",
         "id": "way/727840564"
@@ -112520,6 +112551,7 @@
         "oneway:bicycle": "no",
         "oneway:mofa": "no",
         "overtaking:motor_vehicle": "no",
+        "sidewalk:both": "separate",
         "surface": "concrete",
         "traffic_sign": "BE:ZONE;BE:F111",
         "id": "way/727840566"
@@ -116564,6 +116596,7 @@
         "name": "Markt",
         "oneway": "no",
         "overtaking:motor_vehicle": "no",
+        "sidewalk:both": "separate",
         "surface": "paving_stones",
         "traffic_sign": "BE:ZONE;BE:F111",
         "id": "way/781292754"
@@ -116595,6 +116628,7 @@
       "id": "way/781293178",
       "properties": {
         "highway": "path",
+        "surface": "concrete",
         "id": "way/781293178"
       },
       "geometry": {
@@ -125804,6 +125838,7 @@
       "id": "way/1065691972",
       "properties": {
         "highway": "footway",
+        "surface": "concrete",
         "id": "way/1065691972"
       },
       "geometry": {
@@ -142212,6 +142247,28 @@
           [
             3.7093498,
             51.0434718
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1594676819",
+      "properties": {
+        "highway": "path",
+        "surface": "paving_stones",
+        "id": "way/1594676819"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.5249398,
+            50.9856814
+          ],
+          [
+            3.5251088,
+            50.9857307
           ]
         ]
       }
@@ -163687,6 +163744,7 @@
         "highway": "residential",
         "name": "Groot Begijnhof",
         "name:etymology:wikidata": "Q3041140",
+        "surface": "asphalt",
         "wikidata": "Q115810016",
         "zone:traffic": "BE-VLG:urban",
         "id": "way/129926057"
