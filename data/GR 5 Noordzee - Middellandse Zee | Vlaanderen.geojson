@@ -1293,7 +1293,8 @@
         "lanes": "1",
         "maxspeed": "50",
         "name": "Lousbeekstraat",
-        "surface": "sett",
+        "smoothness": "bad",
+        "surface": "cobblestone",
         "id": "way/11967015"
       },
       "geometry": {
@@ -1316,8 +1317,8 @@
             50.9455396
           ],
           [
-            5.4998692,
-            50.945573
+            5.4998745,
+            50.9455675
           ],
           [
             5.4999852,
@@ -23191,15 +23192,20 @@
       "type": "Feature",
       "id": "way/206178437",
       "properties": {
+        "bicycle": "yes",
         "highway": "cycleway",
+        "horse": "no",
         "lanes": "1",
         "maxspeed": "30",
+        "mofa": "yes",
         "motor_vehicle": "no",
         "name": "Bronsbosstraat",
         "sidewalk": "no",
         "smoothness": "excellent",
+        "speed_pedelec": "yes",
         "surface": "asphalt",
-        "tracktype": "grade1",
+        "traffic_sign": "BE:C3,BE:M12_nl",
+        "vehicle": "no",
         "id": "way/206178437"
       },
       "geometry": {
@@ -27363,8 +27369,10 @@
         "name": "Veugenstraat",
         "sidewalk": "no",
         "smoothness": "good",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
         "width": "5",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/232912609"
       },
       "geometry": {
@@ -35119,7 +35127,8 @@
         "bicycle": "designated",
         "foot": "designated",
         "highway": "cycleway",
-        "surface": "sett",
+        "smoothness": "bad",
+        "surface": "cobblestone",
         "id": "way/393521547"
       },
       "geometry": {
@@ -50890,7 +50899,8 @@
         "highway": "cycleway",
         "lanes": "1",
         "name": "Lousbeekstraat",
-        "surface": "sett",
+        "smoothness": "bad",
+        "surface": "cobblestone",
         "id": "way/1031131432"
       },
       "geometry": {
@@ -59844,9 +59854,11 @@
       "properties": {
         "highway": "residential",
         "lanes": "2",
-        "maxspeed": "70",
+        "maxspeed": "50",
         "name": "Lousbeekstraat",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/1489150994"
       },
       "geometry": {

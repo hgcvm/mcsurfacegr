@@ -499,7 +499,7 @@
       "id": "way/18443237",
       "properties": {
         "bridge": "yes",
-        "cycleway": "lane",
+        "cycleway": "shared_lane",
         "highway": "tertiary",
         "lane_markings": "no",
         "layer": "1",
@@ -526,7 +526,7 @@
       "type": "Feature",
       "id": "way/18443238",
       "properties": {
-        "cycleway": "lane",
+        "cycleway": "shared_lane",
         "highway": "tertiary",
         "lane_markings": "no",
         "name": "Havenlaan",
@@ -2942,7 +2942,7 @@
       "type": "Feature",
       "id": "way/34913451",
       "properties": {
-        "cycleway": "lane",
+        "cycleway": "shared_lane",
         "highway": "tertiary",
         "lane_markings": "no",
         "name": "Havenlaan",
@@ -7360,10 +7360,6 @@
           [
             5.0937807,
             50.6544774
-          ],
-          [
-            5.0937468,
-            50.6544949
           ],
           [
             5.0937096,
@@ -29176,39 +29172,15 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.0783399,
-            50.6910694
+            5.0787042,
+            50.6898872
           ],
           [
-            5.0784019,
-            50.6909479
-          ],
-          [
-            5.0784415,
-            50.6908164
-          ],
-          [
-            5.078477,
-            50.6906965
-          ],
-          [
-            5.0785818,
-            50.6903086
-          ],
-          [
-            5.078597,
-            50.6902481
-          ],
-          [
-            5.0787438,
-            50.6898822
-          ],
-          [
-            5.0788807,
+            5.078849,
             50.6893963
           ],
           [
-            5.0789032,
+            5.0788781,
             50.689278
           ],
           [
@@ -44573,6 +44545,49 @@
           [
             5.172437,
             50.7806466
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1595868429",
+      "properties": {
+        "highway": "residential",
+        "surface": "asphalt",
+        "width": "4",
+        "id": "way/1595868429"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.0783399,
+            50.6910694
+          ],
+          [
+            5.0784019,
+            50.6909479
+          ],
+          [
+            5.0784415,
+            50.6908164
+          ],
+          [
+            5.078477,
+            50.6906965
+          ],
+          [
+            5.0785818,
+            50.6903086
+          ],
+          [
+            5.078597,
+            50.6902481
+          ],
+          [
+            5.0787042,
+            50.6898872
           ]
         ]
       }
