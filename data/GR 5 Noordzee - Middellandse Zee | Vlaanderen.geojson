@@ -2699,6 +2699,7 @@
       "type": "Feature",
       "id": "way/29882024",
       "properties": {
+        "bicycle": "designated",
         "cyclestreet": "yes",
         "highway": "residential",
         "maxspeed": "30",
@@ -2706,6 +2707,7 @@
         "official_name": "O.-L.-Vrouwestraat",
         "overtaking:motor_vehicle": "no",
         "surface": "asphalt",
+        "traffic_sign": "BE:F111",
         "id": "way/29882024"
       },
       "geometry": {
@@ -2734,12 +2736,15 @@
       "type": "Feature",
       "id": "way/29891972",
       "properties": {
+        "bicycle": "designated",
         "cyclestreet": "yes",
         "highway": "residential",
         "maxspeed": "30",
         "name": "Kerkstraat",
         "overtaking:motor_vehicle": "no",
+        "smoothness": "good",
         "surface": "asphalt",
+        "traffic_sign": "BE:F111",
         "id": "way/29891972"
       },
       "geometry": {
@@ -6496,12 +6501,15 @@
       "type": "Feature",
       "id": "way/35479347",
       "properties": {
+        "bicycle": "designated",
         "cyclestreet": "yes",
         "highway": "residential",
         "maxspeed": "30",
         "name": "Kerkstraat",
         "overtaking:motor_vehicle": "no",
+        "smoothness": "good",
         "surface": "asphalt",
+        "traffic_sign": "BE:F111",
         "id": "way/35479347"
       },
       "geometry": {
@@ -6591,9 +6599,13 @@
       "id": "way/35479362",
       "properties": {
         "highway": "unclassified",
+        "maxspeed": "50",
         "name": "Boeneveldstraat",
+        "smoothness": "good",
+        "source:maxspeed": "sign",
         "surface": "asphalt",
         "width": "3",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/35479362"
       },
       "geometry": {
@@ -6710,9 +6722,12 @@
         "cycleway:both": "no",
         "highway": "unclassified",
         "lane_markings": "no",
+        "maxspeed": "50",
         "name": "Hansenstraat",
+        "source:maxspeed": "sign",
         "surface": "asphalt",
         "width": "3",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/35479365"
       },
       "geometry": {
@@ -10491,8 +10506,8 @@
             50.9251612
           ],
           [
-            5.5737312,
-            50.9251342
+            5.5737466,
+            50.9251245
           ],
           [
             5.574039,
@@ -26649,7 +26664,9 @@
         "name": "Hoogstraat",
         "operator": "Agentschap Wegen en Verkeer",
         "ref": "N77",
+        "source:maxspeed": "BE-VLG:zone30",
         "surface": "concrete",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/232077600"
       },
       "geometry": {
@@ -41829,12 +41846,16 @@
       "type": "Feature",
       "id": "way/607144751",
       "properties": {
+        "bicycle": "designated",
+        "cyclestreet": "yes",
         "highway": "unclassified",
         "lit": "yes",
         "maxspeed": "30",
         "name": "Blookbergstraat",
+        "overtaking:motor_vehicle": "no",
         "source:maxspeed": "BE:zone30",
         "surface": "asphalt",
+        "traffic_sign": "BE:F111",
         "zone:traffic": "BE-VLG:urban",
         "id": "way/607144751"
       },
@@ -41842,8 +41863,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.572232,
-            50.9276188
+            5.5722132,
+            50.9275875
           ],
           [
             5.5722228,
@@ -41888,8 +41909,11 @@
       "type": "Feature",
       "id": "way/607476081",
       "properties": {
-        "highway": "cycleway",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
         "name": "Blookbergstraat",
+        "segregated": "no",
         "surface": "concrete",
         "id": "way/607476081"
       },
@@ -43013,8 +43037,8 @@
             50.9231498
           ],
           [
-            5.5743547,
-            50.9230821
+            5.5743527,
+            50.9230825
           ]
         ]
       }
@@ -44795,8 +44819,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.5743547,
-            50.9230821
+            5.5743527,
+            50.9230825
           ],
           [
             5.5734068,
@@ -57575,10 +57599,13 @@
         "bicycle": "designated",
         "foot": "designated",
         "highway": "path",
+        "horse": "no",
         "lit": "yes",
+        "motor_vehicle": "permit",
         "name": "Blookbergstraat",
         "segregated": "no",
         "surface": "concrete",
+        "vehicle": "no",
         "id": "way/1341351599"
       },
       "geometry": {
@@ -57629,8 +57656,8 @@
             50.9275625
           ],
           [
-            5.572232,
-            50.9276188
+            5.5722132,
+            50.9275875
           ]
         ]
       }
