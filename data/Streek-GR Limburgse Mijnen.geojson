@@ -1024,9 +1024,12 @@
       "properties": {
         "highway": "residential",
         "lit": "yes",
+        "maxspeed": "50",
         "name": "Halstraat",
         "sidewalk": "no",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "paving_stones",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/29339205"
       },
       "geometry": {
@@ -1037,7 +1040,7 @@
             51.0496546
           ],
           [
-            5.3265649,
+            5.3265636,
             51.0497654
           ]
         ]
@@ -4193,16 +4196,19 @@
       "properties": {
         "highway": "residential",
         "lit": "yes",
+        "maxspeed": "50",
         "name": "Halstraat",
         "sidewalk": "no",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/93402241"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            5.3265649,
+            5.3265636,
             51.0497654
           ],
           [
@@ -19161,9 +19167,11 @@
       "id": "way/308418849",
       "properties": {
         "highway": "residential",
+        "maxspeed": "50",
         "name": "Halstraat",
-        "source": "Yahoo",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/308418849"
       },
       "geometry": {
@@ -23461,8 +23469,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.4321098,
-            51.0320187
+            5.4321333,
+            51.0320107
           ],
           [
             5.4324276,
@@ -27444,11 +27452,13 @@
         "cycleway": "no",
         "highway": "unclassified",
         "lane_markings": "no",
-        "maxspeed": "70",
+        "maxspeed": "50",
         "name": "Horionweg",
         "smoothness": "intermediate",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
         "width": "3",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/510535660"
       },
       "geometry": {
@@ -44404,7 +44414,6 @@
         "highway": "residential",
         "maxspeed": "30",
         "name": "Pastoor Paquaylaan",
-        "source": "Yahoo",
         "surface": "asphalt",
         "id": "way/1272489160"
       },
@@ -44661,8 +44670,12 @@
       "properties": {
         "highway": "tertiary",
         "lanes": "2",
+        "maxspeed": "50",
         "name": "Obbeekstraat",
+        "smoothness": "intermediate",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/1272591767"
       },
       "geometry": {
@@ -46005,8 +46018,12 @@
             51.0494018
           ],
           [
-            5.3359858,
-            51.0493543
+            5.3360327,
+            51.0493621
+          ],
+          [
+            5.3359831,
+            51.049356
           ]
         ]
       }
@@ -51520,8 +51537,8 @@
             51.0321167
           ],
           [
-            5.4321098,
-            51.0320187
+            5.4321333,
+            51.0320107
           ]
         ]
       }
@@ -51708,9 +51725,12 @@
       "properties": {
         "highway": "residential",
         "lit": "yes",
+        "maxspeed": "50",
         "name": "Halstraat",
         "sidewalk": "no",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/1303143314"
       },
       "geometry": {
@@ -51904,8 +51924,11 @@
       "properties": {
         "cycleway": "track",
         "highway": "residential",
+        "maxspeed": "50",
         "name": "Galgenbergstraat",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/1303146090"
       },
       "geometry": {
@@ -51941,16 +51964,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.3359858,
-            51.0493543
+            5.3359831,
+            51.049356
           ],
           [
-            5.3358899,
-            51.0497062
-          ],
-          [
-            5.3357396,
-            51.0502851
+            5.3358249,
+            51.0499598
           ]
         ]
       }
@@ -57966,8 +57985,7 @@
         "highway": "residential",
         "maxspeed": "30",
         "name": "Pastoor Paquaylaan",
-        "source": "Yahoo",
-        "surface": "paving_stones",
+        "surface": "asphalt",
         "id": "way/1418428175"
       },
       "geometry": {
@@ -57991,8 +58009,7 @@
         "highway": "residential",
         "maxspeed": "30",
         "name": "Pastoor Paquaylaan",
-        "source": "Yahoo",
-        "surface": "paving_stones",
+        "surface": "asphalt",
         "id": "way/1418428176"
       },
       "geometry": {
@@ -59059,6 +59076,33 @@
           [
             5.4804768,
             50.9758401
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597318824",
+      "properties": {
+        "cycleway": "track",
+        "highway": "residential",
+        "maxspeed": "50",
+        "name": "Kolderstraat",
+        "source:maxspeed": "BE-VLG:zone50",
+        "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
+        "id": "way/1597318824"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.3358249,
+            51.0499598
+          ],
+          [
+            5.3357396,
+            51.0502851
           ]
         ]
       }

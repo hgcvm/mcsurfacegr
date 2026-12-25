@@ -10317,7 +10317,7 @@
       "type": "Feature",
       "id": "way/58878894",
       "properties": {
-        "cycleway": "track",
+        "bicycle": "use_sidepath",
         "highway": "residential",
         "lanes": "2",
         "maxspeed": "50",
@@ -10706,46 +10706,6 @@
     },
     {
       "type": "Feature",
-      "id": "way/74171792",
-      "properties": {
-        "cycleway:right": "track",
-        "highway": "unclassified",
-        "name": "Berkerwinningstraat",
-        "surface": "asphalt",
-        "id": "way/74171792"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            5.279737,
-            50.968817
-          ],
-          [
-            5.2799242,
-            50.9687694
-          ],
-          [
-            5.2800666,
-            50.968725
-          ],
-          [
-            5.2802166,
-            50.968665
-          ],
-          [
-            5.2805158,
-            50.9685246
-          ],
-          [
-            5.2809556,
-            50.9683188
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "way/75285039",
       "properties": {
         "cycleway": "no",
@@ -10978,11 +10938,14 @@
       "properties": {
         "highway": "residential",
         "lane_markings": "no",
+        "maxspeed": "50",
         "maxweight": "3.5",
         "maxweight:conditional": "none @ destination",
         "name": "Laarstraat",
+        "source:maxspeed": "BE-VLG:urban",
         "source:maxweight": "zone",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/75435049"
       },
       "geometry": {
@@ -11497,11 +11460,14 @@
       "properties": {
         "highway": "residential",
         "lane_markings": "no",
+        "maxspeed": "50",
         "maxweight": "3.5",
         "maxweight:conditional": "none @ destination",
         "name": "Laarstraat",
+        "source:maxspeed": "BE-VLG:urban",
         "source:maxweight": "zone",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/83337961"
       },
       "geometry": {
@@ -11865,6 +11831,7 @@
         "cycleway": "lane",
         "highway": "tertiary",
         "lanes": "2",
+        "maxspeed": "70",
         "name": "Westlaan",
         "surface": "asphalt",
         "id": "way/87837443"
@@ -12253,8 +12220,17 @@
       "type": "Feature",
       "id": "way/92461999",
       "properties": {
-        "highway": "unclassified",
+        "bicycle": "yes",
+        "designation": "towpath",
+        "highway": "service",
+        "horse": "no",
+        "maxspeed": "30",
+        "mofa": "yes",
+        "speed_pedelec": "yes",
         "surface": "asphalt",
+        "traffic_sign": "BE:C3,BE:M12_nl",
+        "vehicle": "no",
+        "vehicle:conditional": "yes @ permit",
         "id": "way/92461999"
       },
       "geometry": {
@@ -12269,12 +12245,8 @@
             50.9689
           ],
           [
-            5.27975,
-            50.9688517
-          ],
-          [
-            5.279737,
-            50.968817
+            5.2797453,
+            50.9688525
           ]
         ]
       }
@@ -13392,10 +13364,13 @@
         "bicycle": "yes",
         "foot": "yes",
         "highway": "residential",
+        "maxspeed": "50",
         "name": "Pannewinning",
         "noexit": "yes",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
         "width": "3",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/117993688"
       },
       "geometry": {
@@ -19676,11 +19651,14 @@
       "id": "way/197860956",
       "properties": {
         "highway": "tertiary",
+        "maxspeed": "50",
         "maxweight": "3.5",
         "maxweight:conditional": "none @ destination",
         "name": "Kerkstraat",
+        "source:maxspeed": "BE-VLG:urban",
         "source:maxweight": "zone",
         "surface": "paving_stones",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/197860956"
       },
       "geometry": {
@@ -20438,13 +20416,16 @@
       "id": "way/197974319",
       "properties": {
         "bicycle": "yes",
+        "designation": "towpath",
         "highway": "service",
+        "horse": "no",
+        "maxspeed": "30",
         "mofa": "yes",
-        "motor_vehicle:conditional": "yes @ permit_holder",
+        "speed_pedelec": "yes",
         "surface": "asphalt",
-        "towpath": "yes",
-        "traffic_sign": "BE:C3,BE:Type-IV",
+        "traffic_sign": "BE:C3,BE:M12_nl",
         "vehicle": "no",
+        "vehicle:conditional": "yes @ permit",
         "id": "way/197974319"
       },
       "geometry": {
@@ -21027,8 +21008,9 @@
       "type": "Feature",
       "id": "way/198092834",
       "properties": {
+        "bicycle": "no",
         "highway": "footway",
-        "surface": "cobblestone",
+        "surface": "concrete",
         "vehicle": "no",
         "id": "way/198092834"
       },
@@ -21050,10 +21032,6 @@
           [
             5.2720086,
             50.9865554
-          ],
-          [
-            5.2718757,
-            50.9863386
           ]
         ]
       }
@@ -21209,9 +21187,12 @@
       "id": "way/198233323",
       "properties": {
         "highway": "residential",
+        "maxspeed": "50",
         "name": "Broederspad",
         "smoothness": "good",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/198233323"
       },
       "geometry": {
@@ -21313,8 +21294,10 @@
         "highway": "unclassified",
         "maxspeed": "50",
         "name": "Bruynebosstraat",
+        "source:maxspeed": "BE-VLG:zone50",
         "surface": "asphalt",
         "width": "3.5",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/198296900"
       },
       "geometry": {
@@ -32313,8 +32296,8 @@
             50.9535432
           ],
           [
-            5.3042018,
-            50.9535041
+            5.3042365,
+            50.9535282
           ]
         ]
       }
@@ -36305,9 +36288,18 @@
       "type": "Feature",
       "id": "way/421698680",
       "properties": {
-        "highway": "unclassified",
+        "bicycle": "yes",
+        "designation": "towpath",
+        "highway": "service",
+        "horse": "no",
+        "maxspeed": "30",
+        "mofa": "yes",
         "name": "Berkerwinningstraat",
+        "speed_pedelec": "yes",
         "surface": "asphalt",
+        "traffic_sign": "BE:C3,BE:M12_nl",
+        "vehicle": "no",
+        "vehicle:conditional": "yes @ permit",
         "id": "way/421698680"
       },
       "geometry": {
@@ -44854,6 +44846,7 @@
         "cycleway": "lane",
         "highway": "tertiary",
         "lanes": "2",
+        "maxspeed": "70",
         "name": "Rekhovenstraat",
         "surface": "concrete",
         "id": "way/746428658"
@@ -45280,8 +45273,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.2779345,
-            50.9694592
+            5.2779539,
+            50.9694516
           ],
           [
             5.2793336,
@@ -45309,12 +45302,8 @@
             50.9695322
           ],
           [
-            5.2778084,
-            50.9692565
-          ],
-          [
-            5.277751,
-            50.9692798
+            5.2778047,
+            50.969235
           ]
         ]
       }
@@ -46568,14 +46557,17 @@
       "id": "way/852470549",
       "properties": {
         "bicycle": "yes",
+        "designation": "towpath",
         "highway": "service",
+        "horse": "no",
         "maxspeed": "30",
         "mofa": "yes",
-        "motor_vehicle:conditional": "yes @ permit_holder",
+        "speed_pedelec": "yes",
         "surface": "asphalt",
         "towpath": "yes",
-        "traffic_sign": "BE:C3,BE:Type-IV",
+        "traffic_sign": "BE:C3,BE:M12_nl",
         "vehicle": "no",
+        "vehicle:conditional": "yes @ permit",
         "id": "way/852470549"
       },
       "geometry": {
@@ -46600,10 +46592,6 @@
           [
             5.2751065,
             50.9722892
-          ],
-          [
-            5.2732696,
-            50.9731229
           ],
           [
             5.2727649,
@@ -51084,18 +51072,20 @@
       "properties": {
         "highway": "cycleway",
         "oneway": "yes",
+        "smoothness": "good",
+        "surface": "asphalt",
         "id": "way/1056366785"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            5.277751,
-            50.9692798
+            5.2777577,
+            50.9692553
           ],
           [
-            5.2779345,
-            50.9694592
+            5.2779539,
+            50.9694516
           ]
         ]
       }
@@ -51661,6 +51651,7 @@
         "cycleway": "lane",
         "highway": "tertiary",
         "lanes": "2",
+        "maxspeed": "70",
         "name": "Westlaan",
         "surface": "asphalt",
         "id": "way/1074881530"
@@ -52375,7 +52366,17 @@
       "type": "Feature",
       "id": "way/1096721930",
       "properties": {
-        "highway": "path",
+        "bicycle": "yes",
+        "designation": "towpath",
+        "highway": "service",
+        "horse": "no",
+        "maxspeed": "30",
+        "mofa": "yes",
+        "speed_pedelec": "yes",
+        "surface": "asphalt",
+        "traffic_sign": "BE:C3,BE:M12_nl",
+        "vehicle": "no",
+        "vehicle:conditional": "yes @ permit",
         "id": "way/1096721930"
       },
       "geometry": {
@@ -52384,6 +52385,10 @@
           [
             5.2437813,
             50.9965632
+          ],
+          [
+            5.2437397,
+            50.9965529
           ],
           [
             5.2434758,
@@ -54438,16 +54443,19 @@
       "type": "Feature",
       "id": "way/1154722347",
       "properties": {
+        "bicycle": "yes",
         "designation": "towpath",
         "highway": "service",
-        "horse": "unknown",
-        "maxspeed": "50",
-        "maxweight": "3.5",
+        "horse": "no",
+        "maxspeed": "30",
         "maxweight:conditional": "none @ destination",
-        "motor_vehicle": "unknown",
+        "mofa": "yes",
         "name": "Industriestraat",
-        "source:maxweight": "zone",
+        "speed_pedelec": "yes",
         "surface": "asphalt",
+        "traffic_sign": "BE:C3,BE:M12_nl",
+        "vehicle": "no",
+        "vehicle:conditional": "yes @ permit",
         "id": "way/1154722347"
       },
       "geometry": {
@@ -55882,16 +55890,19 @@
       "type": "Feature",
       "id": "way/1271721503",
       "properties": {
+        "bicycle": "yes",
         "designation": "towpath",
         "highway": "service",
-        "horse": "unknown",
-        "maxspeed": "50",
-        "maxweight": "3.5",
+        "horse": "no",
+        "maxspeed": "30",
         "maxweight:conditional": "none @ destination",
-        "motor_vehicle": "unknown",
+        "mofa": "yes",
         "name": "Industriestraat",
-        "source:maxweight": "zone",
+        "speed_pedelec": "yes",
         "surface": "asphalt",
+        "traffic_sign": "BE:C3,BE:M12_nl",
+        "vehicle": "no",
+        "vehicle:conditional": "yes @ permit",
         "id": "way/1271721503"
       },
       "geometry": {
@@ -57818,7 +57829,7 @@
       "type": "Feature",
       "id": "way/1348990218",
       "properties": {
-        "highway": "footway",
+        "highway": "path",
         "surface": "compacted",
         "id": "way/1348990218"
       },
@@ -57830,24 +57841,28 @@
             50.9869928
           ],
           [
-            5.2722762,
-            50.9869773
+            5.2720307,
+            50.9869562
           ],
           [
-            5.2725769,
-            50.987071
+            5.2721608,
+            50.9869512
           ],
           [
-            5.2728171,
-            50.9871689
+            5.2722796,
+            50.9869722
           ],
           [
-            5.2728641,
-            50.9871885
+            5.2725675,
+            50.9870655
           ],
           [
-            5.2730709,
-            50.9872802
+            5.2727749,
+            50.9871587
+          ],
+          [
+            5.2730354,
+            50.9872696
           ]
         ]
       }
@@ -58564,11 +58579,14 @@
       "id": "way/1418155291",
       "properties": {
         "highway": "tertiary",
+        "maxspeed": "50",
         "maxweight": "3.5",
         "maxweight:conditional": "none @ destination",
         "name": "Kerkstraat",
+        "source:maxspeed": "BE-VLG:urban",
         "source:maxweight": "zone",
         "surface": "paving_stones",
+        "zone:traffic": "BE-VLG:urban",
         "id": "way/1418155291"
       },
       "geometry": {
@@ -58899,34 +58917,6 @@
           [
             4.7263662,
             51.2290581
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/1442311592",
-      "properties": {
-        "bicycle": "yes",
-        "foot": "yes",
-        "highway": "path",
-        "surface": "paved",
-        "id": "way/1442311592"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            5.2808638,
-            50.9682575
-          ],
-          [
-            5.2809141,
-            50.9682858
-          ],
-          [
-            5.2809556,
-            50.9683188
           ]
         ]
       }
@@ -60931,20 +60921,25 @@
       "type": "Feature",
       "id": "way/1533023904",
       "properties": {
+        "cycleway": "shared_lane",
         "highway": "residential",
+        "maxspeed": "50",
         "maxweight": "3.5",
         "maxweight:conditional": "none @ destination",
         "name": "Galgeneinde",
+        "smoothness": "good",
+        "source:maxspeed": "BE-VLG:zone50",
         "source:maxweight": "zone",
         "surface": "asphalt",
+        "zone:traffic": "BE-VLG:rural",
         "id": "way/1533023904"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            5.2729516,
-            50.9874067
+            5.2729512,
+            50.9874071
           ],
           [
             5.2731997,
@@ -60970,22 +60965,23 @@
       "id": "way/1533023905",
       "properties": {
         "highway": "path",
+        "surface": "compacted",
         "id": "way/1533023905"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            5.2730709,
-            50.9872802
+            5.2730354,
+            50.9872696
           ],
           [
-            5.2730294,
-            50.987337
+            5.273024,
+            50.9873298
           ],
           [
-            5.2729516,
-            50.9874067
+            5.2729512,
+            50.9874071
           ]
         ]
       }
@@ -61668,6 +61664,171 @@
           [
             5.0814258,
             50.9804045
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597359640",
+      "properties": {
+        "bicycle": "no",
+        "highway": "footway",
+        "surface": "cobblestone",
+        "vehicle": "no",
+        "id": "way/1597359640"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.2720086,
+            50.9865554
+          ],
+          [
+            5.2718757,
+            50.9863386
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597364186",
+      "properties": {
+        "highway": "unclassified",
+        "surface": "asphalt",
+        "id": "way/1597364186"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.2797453,
+            50.9688525
+          ],
+          [
+            5.279737,
+            50.968817
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597364187",
+      "properties": {
+        "highway": "cycleway",
+        "oneway": "no",
+        "smoothness": "good",
+        "surface": "concrete",
+        "id": "way/1597364187"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.2797219,
+            50.9687736
+          ],
+          [
+            5.279962,
+            50.9687221
+          ],
+          [
+            5.2801457,
+            50.9686503
+          ],
+          [
+            5.28054,
+            50.9684666
+          ],
+          [
+            5.2806875,
+            50.9684008
+          ],
+          [
+            5.2807794,
+            50.9683328
+          ],
+          [
+            5.2808638,
+            50.9682575
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597364188",
+      "properties": {
+        "highway": "cycleway",
+        "id": "way/1597364188"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.2797219,
+            50.9687736
+          ],
+          [
+            5.279737,
+            50.968817
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597364190",
+      "properties": {
+        "handrail": "yes",
+        "highway": "footway",
+        "surface": "concrete",
+        "id": "way/1597364190"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.2778047,
+            50.969235
+          ],
+          [
+            5.2777847,
+            50.9692394
+          ],
+          [
+            5.2777577,
+            50.9692553
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597429396",
+      "properties": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "segregated": "no",
+        "smoothness": "intermediate",
+        "surface": "compacted",
+        "width": "4",
+        "id": "way/1597429396"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.3042365,
+            50.9535282
+          ],
+          [
+            5.3042018,
+            50.9535041
           ]
         ]
       }
