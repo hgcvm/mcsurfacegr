@@ -15419,7 +15419,7 @@
         "lane_markings": "no",
         "maxspeed": "30",
         "name": "Piringerbroek",
-        "surface": "concrete",
+        "surface": "asphalt",
         "traffic_sign": "BE:F99c",
         "id": "way/27330771"
       },
@@ -17033,6 +17033,7 @@
         "highway": "residential",
         "maxspeed": "50",
         "name": "Mulkerstraat",
+        "surface": "concrete",
         "id": "way/28762765"
       },
       "geometry": {
@@ -17051,8 +17052,8 @@
             50.7858423
           ],
           [
-            5.4436183,
-            50.7867401
+            5.4441249,
+            50.7864353
           ]
         ]
       }
@@ -17458,6 +17459,7 @@
         "highway": "residential",
         "maxspeed": "50",
         "name": "De Locht",
+        "surface": "asphalt",
         "id": "way/29418033"
       },
       "geometry": {
@@ -17490,10 +17492,6 @@
           [
             5.4421566,
             50.788048
-          ],
-          [
-            5.4420308,
-            50.7879465
           ]
         ]
       }
@@ -17534,15 +17532,12 @@
         "highway": "residential",
         "maxspeed": "50",
         "name": "Mulkerstraat",
+        "surface": "paving_stones",
         "id": "way/29448802"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [
-            5.4436183,
-            50.7867401
-          ],
           [
             5.4434482,
             50.7868476
@@ -17554,10 +17549,6 @@
           [
             5.4421167,
             50.7878473
-          ],
-          [
-            5.4420308,
-            50.7879465
           ]
         ]
       }
@@ -31922,7 +31913,7 @@
         "highway": "track",
         "horse": "yes",
         "motor_vehicle": "destination",
-        "surface": "grass",
+        "surface": "dirt",
         "tracktype": "grade4",
         "id": "way/38875960"
       },
@@ -32114,6 +32105,18 @@
           [
             5.4430892,
             50.7789639
+          ],
+          [
+            5.4440125,
+            50.7789659
+          ],
+          [
+            5.4443412,
+            50.7789795
+          ],
+          [
+            5.4445667,
+            50.7789824
           ]
         ]
       }
@@ -53510,10 +53513,17 @@
       "type": "Feature",
       "id": "way/64250009",
       "properties": {
+        "access": "destination",
+        "agricultural": "yes",
+        "bicycle": "yes",
+        "foot": "yes",
         "highway": "unclassified",
+        "horse": "yes",
         "lane_markings": "no",
+        "maxspeed": "30",
         "name": "Wilderstraat",
         "surface": "concrete",
+        "traffic_sign": "BE:F99c",
         "id": "way/64250009"
       },
       "geometry": {
@@ -53570,7 +53580,8 @@
       "id": "way/64250013",
       "properties": {
         "highway": "track",
-        "surface": "ground",
+        "surface": "dirt",
+        "tracktype": "grade3",
         "id": "way/64250013"
       },
       "geometry": {
@@ -53581,28 +53592,32 @@
             50.7930418
           ],
           [
-            5.3886366,
-            50.7931542
+            5.388591,
+            50.7931245
           ],
           [
-            5.3883675,
-            50.7932184
+            5.3883527,
+            50.7932091
           ],
           [
-            5.3877665,
-            50.7934396
+            5.3877853,
+            50.7934218
           ],
           [
-            5.3876624,
-            50.7934949
+            5.3877224,
+            50.7934713
+          ],
+          [
+            5.3877093,
+            50.7935246
           ],
           [
             5.3878811,
             50.7938055
           ],
           [
-            5.3878996,
-            50.7938915
+            5.3878835,
+            50.7938907
           ],
           [
             5.3878554,
@@ -53655,7 +53670,7 @@
         "horse": "yes",
         "maxspeed": "30",
         "surface": "dirt",
-        "tracktype": "grade3",
+        "tracktype": "grade4",
         "traffic_sign": "BE:F99c",
         "id": "way/64250014"
       },
@@ -53761,7 +53776,7 @@
       "properties": {
         "highway": "path",
         "smoothness": "intermediate",
-        "surface": "pebblestone",
+        "surface": "dirt",
         "id": "way/64362265"
       },
       "geometry": {
@@ -53772,36 +53787,60 @@
             50.7930418
           ],
           [
-            5.3891953,
-            50.7930999
+            5.3891162,
+            50.7931143
           ],
           [
-            5.3896198,
-            50.793102
+            5.3895356,
+            50.7931135
           ],
           [
-            5.3903971,
-            50.793644
+            5.3896118,
+            50.7931249
           ],
           [
-            5.3907693,
-            50.7937905
+            5.3903515,
+            50.7936448
+          ],
+          [
+            5.3905213,
+            50.7937171
+          ],
+          [
+            5.3906929,
+            50.7937939
+          ],
+          [
+            5.3908351,
+            50.7938807
           ],
           [
             5.391516,
             50.7944583
           ],
           [
-            5.3920406,
-            50.794847
+            5.3920191,
+            50.7948275
           ],
           [
-            5.3923755,
-            50.7950407
+            5.3923245,
+            50.7949949
           ],
           [
-            5.3926866,
-            50.7951453
+            5.3924471,
+            50.795076
+          ],
+          [
+            5.3925638,
+            50.7951294
+          ],
+          [
+            5.3926812,
+            50.7951351
+          ],
+          [
+            5.3927703,
+            50.7951226
           ],
           [
             5.3932723,
@@ -84397,7 +84436,8 @@
         "horse": "yes",
         "motor_vehicle": "no",
         "name": "Zeedijkerweg",
-        "tracktype": "grade3",
+        "surface": "dirt",
+        "tracktype": "grade4",
         "id": "way/256103038"
       },
       "geometry": {
@@ -96816,8 +96856,12 @@
             50.7918928
           ],
           [
-            5.4377823,
-            50.7918394
+            5.4378019,
+            50.7918741
+          ],
+          [
+            5.4377662,
+            50.7918521
           ]
         ]
       }
@@ -97249,6 +97293,7 @@
         "highway": "unclassified",
         "horse": "yes",
         "lane_markings": "no",
+        "maxspeed": "30",
         "surface": "concrete",
         "traffic_sign": "BE:F99c",
         "id": "way/409626095"
@@ -97263,6 +97308,10 @@
           [
             5.3936058,
             50.7954176
+          ],
+          [
+            5.3937574,
+            50.7956414
           ],
           [
             5.3938962,
@@ -106652,6 +106701,45 @@
     },
     {
       "type": "Feature",
+      "id": "way/596653561",
+      "properties": {
+        "highway": "path",
+        "surface": "grass",
+        "trail_visibility": "good",
+        "id": "way/596653561"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.6453298,
+            51.0418835
+          ],
+          [
+            3.6450625,
+            51.0417441
+          ],
+          [
+            3.6444043,
+            51.0414426
+          ],
+          [
+            3.6438946,
+            51.0412066
+          ],
+          [
+            3.6427533,
+            51.0406922
+          ],
+          [
+            3.6426387,
+            51.0406555
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "way/598513089",
       "properties": {
         "highway": "unclassified",
@@ -111311,12 +111399,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.3760907,
-            50.7954817
+            5.3761095,
+            50.7954796
           ],
           [
-            5.3759669,
-            50.7954645
+            5.3760433,
+            50.7954704
           ],
           [
             5.3756697,
@@ -120074,8 +120162,8 @@
             50.791819
           ],
           [
-            5.4377823,
-            50.7918394
+            5.4377662,
+            50.7918521
           ]
         ]
       }
@@ -120136,7 +120224,7 @@
       "properties": {
         "highway": "path",
         "name": "Zeedijkerweg",
-        "surface": "unpaved",
+        "surface": "dirt",
         "id": "way/857602644"
       },
       "geometry": {
@@ -122072,38 +122160,6 @@
           [
             4.7256023,
             50.8629963
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/907023383",
-      "properties": {
-        "embankment": "yes",
-        "highway": "path",
-        "horse": "no",
-        "surface": "dirt",
-        "id": "way/907023383"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            5.4430892,
-            50.7789639
-          ],
-          [
-            5.4440125,
-            50.7789659
-          ],
-          [
-            5.4443412,
-            50.7789795
-          ],
-          [
-            5.4445667,
-            50.7789824
           ]
         ]
       }
@@ -132918,8 +132974,8 @@
             50.7941505
           ],
           [
-            5.3765742,
-            50.7941996
+            5.3765715,
+            50.7941742
           ],
           [
             5.3763806,
@@ -132946,20 +133002,20 @@
             50.7948651
           ],
           [
-            5.376167,
-            50.7951786
+            5.3761864,
+            50.7952939
           ],
           [
-            5.3761936,
-            50.7953057
+            5.3761815,
+            50.7953163
           ],
           [
-            5.3761665,
-            50.7953312
+            5.3761826,
+            50.7953359
           ],
           [
-            5.3760907,
-            50.7954817
+            5.3761095,
+            50.7954796
           ]
         ]
       }
@@ -142358,6 +142414,106 @@
     },
     {
       "type": "Feature",
+      "id": "way/1597735043",
+      "properties": {
+        "highway": "residential",
+        "maxspeed": "50",
+        "name": "Mulkerstraat",
+        "surface": "paving_stones",
+        "traffic_calming": "table",
+        "id": "way/1597735043"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.4421167,
+            50.7878473
+          ],
+          [
+            5.4420178,
+            50.7879371
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597735045",
+      "properties": {
+        "highway": "residential",
+        "maxspeed": "50",
+        "name": "De Locht",
+        "surface": "paving_stones",
+        "traffic_calming": "table",
+        "id": "way/1597735045"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.4421566,
+            50.788048
+          ],
+          [
+            5.4420178,
+            50.7879371
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597735046",
+      "properties": {
+        "highway": "residential",
+        "maxspeed": "50",
+        "name": "Mulkerstraat",
+        "surface": "paving_stones",
+        "traffic_calming": "table",
+        "id": "way/1597735046"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.4436183,
+            50.7867401
+          ],
+          [
+            5.4434482,
+            50.7868476
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1597735048",
+      "properties": {
+        "highway": "residential",
+        "maxspeed": "50",
+        "name": "Mulkerstraat",
+        "surface": "paving_stones",
+        "traffic_calming": "table",
+        "id": "way/1597735048"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.4441249,
+            50.7864353
+          ],
+          [
+            5.4436183,
+            50.7867401
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "way/31347411",
       "properties": {
         "bridge": "yes",
@@ -149175,7 +149331,8 @@
       "type": "Feature",
       "id": "way/122718431",
       "properties": {
-        "cycleway:right": "no",
+        "check_date:cycleway": "2026-12-26",
+        "cycleway:both": "no",
         "highway": "tertiary",
         "lanes": "2",
         "lit": "yes",
@@ -155044,11 +155201,16 @@
       "type": "Feature",
       "id": "way/1116482786",
       "properties": {
+        "check_date:lit": "2026-12-26",
+        "check_date:sidewalk": "2026-12-26",
         "cycleway:both": "no",
         "highway": "unclassified",
         "lane_markings": "no",
         "lanes": "1",
+        "lit": "no",
+        "maxspeed:type": "DE:urban",
         "name": "Karlshöher Talweg",
+        "sidewalk:both": "no",
         "surface": "asphalt",
         "id": "way/1116482786"
       },
