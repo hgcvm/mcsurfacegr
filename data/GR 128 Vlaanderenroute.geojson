@@ -66393,9 +66393,10 @@
       "id": "way/135767365",
       "properties": {
         "bicycle": "no",
+        "check_date:surface": "2026-12-29",
         "highway": "footway",
         "horse": "no",
-        "surface": "unpaved",
+        "surface": "gravel",
         "id": "way/135767365"
       },
       "geometry": {
@@ -77375,9 +77376,14 @@
       "type": "Feature",
       "id": "way/187280698",
       "properties": {
+        "check_date:cycleway": "2026-12-29",
+        "check_date:surface": "2026-12-29",
+        "cycleway:both": "no",
         "highway": "unclassified",
+        "lane_markings": "no",
         "maxspeed": "70",
         "name": "Scheerstraat",
+        "surface": "asphalt",
         "id": "way/187280698"
       },
       "geometry": {
@@ -80273,8 +80279,12 @@
       "type": "Feature",
       "id": "way/195439234",
       "properties": {
+        "check_date:cycleway": "2026-12-29",
+        "cycleway:both": "no",
         "highway": "unclassified",
+        "lane_markings": "no",
         "name": "Kruisstraat",
+        "oneway": "no",
         "surface": "asphalt",
         "width": "3",
         "id": "way/195439234"
@@ -86539,8 +86549,10 @@
       "type": "Feature",
       "id": "way/286257015",
       "properties": {
+        "check_date:tracktype": "2026-12-29",
         "highway": "track",
         "surface": "dirt",
+        "tracktype": "grade5",
         "id": "way/286257015"
       },
       "geometry": {
@@ -176875,6 +176887,10 @@
             50.8146906
           ],
           [
+            5.1415686,
+            50.8146738
+          ],
+          [
             5.1415521,
             50.8146522
           ],
@@ -177402,9 +177418,11 @@
       "type": "Feature",
       "id": "way/222176875",
       "properties": {
+        "abandoned:railway": "rail",
         "foot": "yes",
         "highway": "cycleway",
         "railway": "abandoned",
+        "ref": "L23",
         "surface": "asphalt",
         "width": "2.3",
         "wikipedia": "nl:Spoorlijn 23",
@@ -177414,36 +177432,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.1475565,
-            50.8127271
-          ],
-          [
-            5.1474743,
-            50.8127635
-          ],
-          [
-            5.1473549,
-            50.8128041
-          ],
-          [
-            5.1471698,
-            50.8128304
-          ],
-          [
-            5.1469003,
-            50.8128762
-          ],
-          [
-            5.1467125,
-            50.8129346
-          ],
-          [
-            5.146514,
-            50.8130101
-          ],
-          [
-            5.1462476,
-            50.8130702
+            5.1457368,
+            50.8132878
           ],
           [
             5.1454318,
@@ -178107,8 +178097,8 @@
         "foot": "yes",
         "highway": "cycleway",
         "motor_vehicle": "destination",
-        "name": "IJzerenweg lijn 23",
         "railway": "abandoned",
+        "ref": "L23",
         "segregated": "no",
         "smoothness": "intermediate",
         "surface": "asphalt",
@@ -178120,12 +178110,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            5.138406,
-            50.81573
-          ],
-          [
-            5.1382604,
-            50.8158528
+            5.1381701,
+            50.8158831
           ],
           [
             5.1346944,
@@ -180761,6 +180747,90 @@
           [
             5.1976587,
             50.8113412
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1598335535",
+      "properties": {
+        "foot": "yes",
+        "highway": "cycleway",
+        "motor_vehicle": "destination",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3",
+        "id": "way/1598335535"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.138406,
+            50.81573
+          ],
+          [
+            5.1382881,
+            50.8158256
+          ],
+          [
+            5.1381701,
+            50.8158831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1598335536",
+      "properties": {
+        "foot": "yes",
+        "highway": "cycleway",
+        "surface": "asphalt",
+        "width": "2.3",
+        "id": "way/1598335536"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.1475565,
+            50.8127271
+          ],
+          [
+            5.1474743,
+            50.8127635
+          ],
+          [
+            5.1473549,
+            50.8128041
+          ],
+          [
+            5.1471698,
+            50.8128304
+          ],
+          [
+            5.1469003,
+            50.8128762
+          ],
+          [
+            5.1467125,
+            50.8129346
+          ],
+          [
+            5.146514,
+            50.8130101
+          ],
+          [
+            5.1462476,
+            50.8130702
+          ],
+          [
+            5.1457368,
+            50.8132878
           ]
         ]
       }
