@@ -7870,7 +7870,7 @@
       "properties": {
         "highway": "unclassified",
         "name": "Lovenjoelsestraat",
-        "surface": "sett",
+        "surface": "cobblestone",
         "id": "way/23990375"
       },
       "geometry": {
@@ -7893,8 +7893,12 @@
             50.8305314
           ],
           [
-            4.7876632,
-            50.8307433
+            4.7876484,
+            50.8307399
+          ],
+          [
+            4.7876734,
+            50.8308627
           ],
           [
             4.7876803,
@@ -46138,7 +46142,8 @@
       "properties": {
         "highway": "residential",
         "name": "Middelbosstraat",
-        "surface": "concrete",
+        "surface": "concrete:lanes",
+        "surface:middle": "cobblestone",
         "width": "3",
         "id": "way/44949433"
       },
@@ -55425,8 +55430,8 @@
             50.8251046
           ],
           [
-            4.7871663,
-            50.8252266
+            4.7872065,
+            50.82523
           ]
         ]
       }
@@ -55972,6 +55977,10 @@
             50.846076
           ],
           [
+            4.7570841,
+            50.8459827
+          ],
+          [
             4.7575945,
             50.8457928
           ],
@@ -56315,28 +56324,40 @@
             50.8288096
           ],
           [
-            4.7870221,
-            50.828561
+            4.7870859,
+            50.8286772
           ],
           [
-            4.7869253,
-            50.8284476
+            4.7870141,
+            50.8285779
           ],
           [
-            4.7868161,
-            50.8283195
+            4.7869092,
+            50.828462
           ],
           [
-            4.7865604,
+            4.7867933,
+            50.8283322
+          ],
+          [
+            4.786685,
+            50.828235
+          ],
+          [
+            4.7865524,
             50.8281348
           ],
           [
-            4.786378,
-            50.8280083
+            4.7864503,
+            50.828069
           ],
           [
-            4.7845538,
-            50.8271694
+            4.7863217,
+            50.8279947
+          ],
+          [
+            4.7843151,
+            50.827072
           ],
           [
             4.7826115,
@@ -56367,12 +56388,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            4.7871663,
-            50.8252266
+            4.7872065,
+            50.82523
           ],
           [
-            4.7862015,
-            50.8253725
+            4.7866689,
+            50.8253073
+          ],
+          [
+            4.7862645,
+            50.825375
+          ],
+          [
+            4.7859428,
+            50.8254325
           ],
           [
             4.7833039,
@@ -66445,7 +66474,8 @@
       "type": "Feature",
       "id": "way/135767545",
       "properties": {
-        "highway": "steps",
+        "highway": "footway",
+        "surface": "gravel",
         "id": "way/135767545"
       },
       "geometry": {
@@ -130494,7 +130524,7 @@
       "properties": {
         "highway": "unclassified",
         "name": "Lovenjoelsestraat",
-        "surface": "sett",
+        "surface": "cobblestone",
         "id": "way/1212186211"
       },
       "geometry": {
@@ -180018,11 +180048,9 @@
         "bicycle": "yes",
         "highway": "unclassified",
         "name": "Ende Poel",
-        "railway": "abandoned",
         "surface": "concrete",
         "vehicle": "destination",
         "width": "3",
-        "wikipedia": "nl:Spoorlijn 23",
         "id": "way/1231906250"
       },
       "geometry": {
@@ -180758,7 +180786,6 @@
         "foot": "yes",
         "highway": "cycleway",
         "motor_vehicle": "destination",
-        "railway": "abandoned",
         "segregated": "no",
         "smoothness": "intermediate",
         "surface": "asphalt",
