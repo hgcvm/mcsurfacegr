@@ -18314,6 +18314,7 @@
       "id": "way/30163328",
       "properties": {
         "highway": "unclassified",
+        "maxspeed": "70",
         "name": "Affligemdreef",
         "id": "way/30163328"
       },
@@ -18323,6 +18324,10 @@
           [
             4.1134881,
             50.925867
+          ],
+          [
+            4.1134912,
+            50.9259337
           ],
           [
             4.1135205,
@@ -18339,8 +18344,12 @@
       "type": "Feature",
       "id": "way/30163348",
       "properties": {
+        "hazard": "animal_crossing",
         "highway": "unclassified",
+        "maxspeed": "50",
         "name": "Nievelveldweg",
+        "smoothness": "good",
+        "surface": "asphalt",
         "id": "way/30163348"
       },
       "geometry": {
@@ -18387,24 +18396,8 @@
             50.9247802
           ],
           [
-            4.1273543,
-            50.9251452
-          ],
-          [
-            4.1272661,
-            50.9251757
-          ],
-          [
-            4.126885,
-            50.9253075
-          ],
-          [
-            4.1265006,
-            50.9254201
-          ],
-          [
-            4.1255096,
-            50.9256042
+            4.1279982,
+            50.9249915
           ]
         ]
       }
@@ -49081,7 +49074,10 @@
       "id": "way/53074233",
       "properties": {
         "highway": "residential",
+        "maxspeed": "50",
         "name": "Kleindriesstraat",
+        "smoothness": "excellent",
+        "surface": "asphalt",
         "id": "way/53074233"
       },
       "geometry": {
@@ -70937,7 +70933,7 @@
       "properties": {
         "bicycle": "designated",
         "foot": "designated",
-        "highway": "residential",
+        "highway": "living_street",
         "maxspeed": "20",
         "name": "Achterweg",
         "surface": "asphalt",
@@ -73131,6 +73127,8 @@
       "id": "way/160767208",
       "properties": {
         "highway": "residential",
+        "maxspeed": "50",
+        "maxweight": "3.5",
         "name": "Nedermolenstraat / Nievelstraat",
         "name:left": "Nedermolenstraat",
         "name:right": "Nievelstraat",
@@ -108880,6 +108878,9 @@
       "id": "way/660346309",
       "properties": {
         "highway": "unclassified",
+        "horse": "destination",
+        "maxspeed": "50",
+        "motor_vehicle": "destination",
         "name": "Nievelveldweg",
         "id": "way/660346309"
       },
@@ -121762,7 +121763,8 @@
       "type": "Feature",
       "id": "way/903432481",
       "properties": {
-        "highway": "residential",
+        "highway": "living_street",
+        "maxspeed": "20",
         "name": "Doornveld",
         "official_vicinal_ref": "002_94_1",
         "surface": "asphalt",
@@ -128687,7 +128689,7 @@
       "properties": {
         "bicycle": "designated",
         "foot": "designated",
-        "highway": "residential",
+        "highway": "living_street",
         "maxspeed": "20",
         "name": "Doornveld",
         "surface": "asphalt",
@@ -133535,7 +133537,8 @@
       "type": "Feature",
       "id": "way/1329313212",
       "properties": {
-        "highway": "residential",
+        "highway": "living_street",
+        "maxspeed": "20",
         "name": "Doornveld",
         "official_vicinal_ref": "002_94_1",
         "surface": "asphalt",
@@ -134843,7 +134846,7 @@
       "properties": {
         "bicycle": "designated",
         "foot": "designated",
-        "highway": "residential",
+        "highway": "living_street",
         "maxspeed": "20",
         "name": "Doornveld",
         "surface": "asphalt",
@@ -141970,6 +141973,48 @@
           [
             3.5273377,
             50.9831473
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1598975527",
+      "properties": {
+        "hazard": "animal_crossing",
+        "highway": "unclassified",
+        "maxspeed": "50",
+        "name": "Nievelveldweg",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "id": "way/1598975527"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.1279982,
+            50.9249915
+          ],
+          [
+            4.1273543,
+            50.9251452
+          ],
+          [
+            4.1272661,
+            50.9251757
+          ],
+          [
+            4.126885,
+            50.9253075
+          ],
+          [
+            4.1265006,
+            50.9254201
+          ],
+          [
+            4.1255096,
+            50.9256042
           ]
         ]
       }
